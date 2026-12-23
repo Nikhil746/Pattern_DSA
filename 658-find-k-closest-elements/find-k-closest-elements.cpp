@@ -1,3 +1,5 @@
+//This problem also solved using BINARY SEARCH
+
 struct cmp {
     bool operator()(const pair<int, int>& a, const pair<int, int>& b) const {
         if (a.first != b.first)
