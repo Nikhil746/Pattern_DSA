@@ -2,7 +2,7 @@ class Solution {
 public:
     void allPossibleCombination(string digits, int n, int idx, string& current,
                                 vector<string>& res,
-                                unordered_map<char, string> numpad) {
+                                unordered_map<char, string>& numpad) {
         if (idx == n) {
             res.push_back(current);
             return;
@@ -15,6 +15,7 @@ public:
         }
         return;
     }
+
     vector<string> letterCombinations(string digits) {
         int idx = 0, n = digits.length();
         string current = "";
