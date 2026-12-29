@@ -1,10 +1,9 @@
 class Solution {
 public:
-    vector<string> allPossible(int n, int open, int close, string& temp,
+    void allPossible(int n, int open, int close, string& temp,
                                vector<string>& res) {
         if (open == n && close == n) {
             res.push_back(temp);
-            return res;
         }
         if(open < n) {
             temp.push_back('(');
@@ -18,13 +17,11 @@ public:
             temp.pop_back();
             //close-- ;
         }
-        return res;
     }
     vector<string> generateParenthesis(int n) {
         vector<string> res;
-        int open = 0, close = 0;
         string temp = "";
-        res = allPossible(n, open, close, temp, res); 
+        allPossible(n, 0, 0, temp, res); 
         return res;
     }
 };
